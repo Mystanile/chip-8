@@ -3,7 +3,7 @@ import pygame
 def main(): 
     from chip8 import Chip8
     chip8 = Chip8()
-    chip8.load_rom("roms/pong.ch8")
+    chip8.load_rom("roms/invaders.ch8")
     #Initialize Pygame
     pygame.init()
     pygame.mixer.init()
